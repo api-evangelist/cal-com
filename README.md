@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cal.com is open-source scheduling infrastructure (Calendly alternative) available as a managed cloud service or self-hosted deployment. The Cal.com API v2 exposes bookings, event types, schedules, availability, slots, webhooks, OAuth, teams, organizations, OOO, conferencing, destination calendars, and the Cal.com Atoms (Platform) for embedding scheduling primitives into other apps.
+Cal.com provides open-source scheduling infrastructure that serves as a flexible alternative to commercial solutions like Calendly. It offers both a managed cloud service and a self‑hosted deployment, enabling organizations of any size to integrate robust booking capabilities directly into their products. The Cal.com API v2 exposes a comprehensive set of resources—including bookings, event types, schedules, availability, slots, webhooks, OAuth, teams, organizations, out‑of‑office settings, conferencing integrations, destination calendars, and the Cal.com Atoms platform for embedding scheduling primitives—allowing developers to build custom workflows and seamless user experiences across a wide range of applications.
 
 **Areas:** Productivity · Scheduling · Calendar · Open Source · Booking
 
@@ -72,7 +72,7 @@ Cal.com is open-source scheduling infrastructure (Calendly alternative) availabl
 
 Everything profiled for Cal.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cal-com/](https://apis.io/providers/cal-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (23)
+### APIs (87)
 
 - [Cal.com Api Keys API](https://apis.io/apis/cal-com/cal-com-api-keys-api/) — The Api Keys API from Cal.com — 1 operation(s) for api keys.
 - [Cal.com Bookings API](https://apis.io/apis/cal-com/cal-com-bookings-api/) — The Bookings API from Cal.com — 16 operation(s) for bookings.
@@ -97,15 +97,80 @@ Everything profiled for Cal.com is published on APIs.io rather than in this repo
 - [Cal.com Webhooks API](https://apis.io/apis/cal-com/cal-com-webhooks-api/) — The Webhooks API from Cal.com — 2 operation(s) for webhooks.
 - [Cal.com REST API v2](https://apis.io/apis/cal-com/rest-api-v2/) — REST API providing full programmatic control over Cal.com resources including calendars, event types, bookings, schedules, teams, and organizations.…
 - [Cal.com O Auth2 API](https://apis.io/apis/cal-com/cal-com-oauth2-api/) — The OAuth2 API from Cal.com — 2 operation(s) for oauth2.
+- [Cal.com Bookings - Email Verification API](https://apis.io/apis/cal-com/cal-com-bookings-email-verification-api/) — The Bookings - Email Verification API from Cal.com — 3 operation(s) for bookings - email verification.
+- [Cal.com Bookings / Routing Trace API](https://apis.io/apis/cal-com/cal-com-bookings-routing-trace-api/) — The Bookings / Routing Trace API from Cal.com — 1 operation(s) for bookings / routing trace.
+- [Cal.com Credits API](https://apis.io/apis/cal-com/cal-com-credits-api/) — The Credits API from Cal.com — 2 operation(s) for credits.
+- [Cal.com Events API](https://apis.io/apis/cal-com/cal-com-events-api/) — The Events API from Cal.com — 21 operation(s) for events.
+- [Cal.com Insights API](https://apis.io/apis/cal-com/cal-com-insights-api/) — The Insights API from Cal.com — 11 operation(s) for insights.
+- [Cal.com Links API](https://apis.io/apis/cal-com/cal-com-links-api/) — The Links API from Cal.com — 1 operation(s) for links.
+- [Cal.com Managed Orgs API](https://apis.io/apis/cal-com/cal-com-managed-orgs-api/) — The Managed Orgs API from Cal.com — 2 operation(s) for managed orgs.
+- [Cal.com Notifications API](https://apis.io/apis/cal-com/cal-com-notifications-api/) — The Notifications API from Cal.com — 9 operation(s) for notifications.
+- [Cal.com Organization Event Types API](https://apis.io/apis/cal-com/cal-com-organization-event-types-api/) — The Organization Event Types API from Cal.com — 8 operation(s) for organization event types.
+- [Cal.com Organization Team Verified Resources API](https://apis.io/apis/cal-com/cal-com-organization-team-verified-resources-api/) — The Organization Team Verified Resources API from Cal.com — 8 operation(s) for organization team verified resources.
+- [Cal.com Orgs / Attributes API](https://apis.io/apis/cal-com/cal-com-orgs-attributes-api/) — The Orgs / Attributes API from Cal.com — 2 operation(s) for orgs / attributes.
+- [Cal.com Orgs / Attributes / Options API](https://apis.io/apis/cal-com/cal-com-orgs-attributes-options-api/) — The Orgs / Attributes / Options API from Cal.com — 7 operation(s) for orgs / attributes / options.
+- [Cal.com Orgs / Attributes / Sync History API](https://apis.io/apis/cal-com/cal-com-orgs-attributes-sync-history-api/) — The Orgs / Attributes / Sync History API from Cal.com — 2 operation(s) for orgs / attributes / sync history.
+- [Cal.com Orgs / Bookings API](https://apis.io/apis/cal-com/cal-com-orgs-bookings-api/) — The Orgs / Bookings API from Cal.com — 3 operation(s) for orgs / bookings.
+- [Cal.com Orgs / Calendar Invites API](https://apis.io/apis/cal-com/cal-com-orgs-calendar-invites-api/) — The Orgs / Calendar Invites API from Cal.com — 1 operation(s) for orgs / calendar invites.
+- [Cal.com Orgs / Delegation Credentials API](https://apis.io/apis/cal-com/cal-com-orgs-delegation-credentials-api/) — The Orgs / Delegation Credentials API from Cal.com — 3 operation(s) for orgs / delegation credentials.
+- [Cal.com Orgs / Memberships API](https://apis.io/apis/cal-com/cal-com-orgs-memberships-api/) — The Orgs / Memberships API from Cal.com — 2 operation(s) for orgs / memberships.
+- [Cal.com Orgs / Roles API](https://apis.io/apis/cal-com/cal-com-orgs-roles-api/) — The Orgs / Roles API from Cal.com — 2 operation(s) for orgs / roles.
+- [Cal.com Orgs / Roles / Permissions API](https://apis.io/apis/cal-com/cal-com-orgs-roles-permissions-api/) — The Orgs / Roles / Permissions API from Cal.com — 2 operation(s) for orgs / roles / permissions.
+- [Cal.com Orgs / Routing forms API](https://apis.io/apis/cal-com/cal-com-orgs-routing-forms-api/) — The Orgs / Routing forms API from Cal.com — 3 operation(s) for orgs / routing forms.
+- [Cal.com Orgs / Schedules API](https://apis.io/apis/cal-com/cal-com-orgs-schedules-api/) — The Orgs / Schedules API from Cal.com — 1 operation(s) for orgs / schedules.
+- [Cal.com Orgs / Secondary Domains API](https://apis.io/apis/cal-com/cal-com-orgs-secondary-domains-api/) — The Orgs / Secondary Domains API from Cal.com — 3 operation(s) for orgs / secondary domains.
+- [Cal.com Orgs / Teams API](https://apis.io/apis/cal-com/cal-com-orgs-teams-api/) — The Orgs / Teams API from Cal.com — 3 operation(s) for orgs / teams.
+- [Cal.com Orgs / Teams / Bookings API](https://apis.io/apis/cal-com/cal-com-orgs-teams-bookings-api/) — The Orgs / Teams / Bookings API from Cal.com — 2 operation(s) for orgs / teams / bookings.
+- [Cal.com Orgs / Teams / Conferencing API](https://apis.io/apis/cal-com/cal-com-orgs-teams-conferencing-api/) — The Orgs / Teams / Conferencing API from Cal.com — 11 operation(s) for orgs / teams / conferencing.
+- [Cal.com Orgs / Teams / Event Types / Private Links API](https://apis.io/apis/cal-com/cal-com-orgs-teams-event-types-private-links-api/) — The Orgs / Teams / Event Types / Private Links API from Cal.com — 2 operation(s) for orgs / teams / event types / private links.
+- [Cal.com Orgs / Teams / Invite API](https://apis.io/apis/cal-com/cal-com-orgs-teams-invite-api/) — The Orgs / Teams / Invite API from Cal.com — 1 operation(s) for orgs / teams / invite.
+- [Cal.com Orgs / Teams / Memberships API](https://apis.io/apis/cal-com/cal-com-orgs-teams-memberships-api/) — The Orgs / Teams / Memberships API from Cal.com — 2 operation(s) for orgs / teams / memberships.
+- [Cal.com Orgs / Teams / Roles API](https://apis.io/apis/cal-com/cal-com-orgs-teams-roles-api/) — The Orgs / Teams / Roles API from Cal.com — 2 operation(s) for orgs / teams / roles.
+- [Cal.com Orgs / Teams / Roles / Permissions API](https://apis.io/apis/cal-com/cal-com-orgs-teams-roles-permissions-api/) — The Orgs / Teams / Roles / Permissions API from Cal.com — 2 operation(s) for orgs / teams / roles / permissions.
+- [Cal.com Orgs / Teams / Routing forms API](https://apis.io/apis/cal-com/cal-com-orgs-teams-routing-forms-api/) — The Orgs / Teams / Routing forms API from Cal.com — 5 operation(s) for orgs / teams / routing forms.
+- [Cal.com Orgs / Teams / Routing forms / Responses API](https://apis.io/apis/cal-com/cal-com-orgs-teams-routing-forms-responses-api/) — The Orgs / Teams / Routing forms / Responses API from Cal.com — 2 operation(s) for orgs / teams / routing forms / responses.
+- [Cal.com Orgs / Teams / Schedules API](https://apis.io/apis/cal-com/cal-com-orgs-teams-schedules-api/) — The Orgs / Teams / Schedules API from Cal.com — 1 operation(s) for orgs / teams / schedules.
+- [Cal.com Orgs / Teams / Stripe API](https://apis.io/apis/cal-com/cal-com-orgs-teams-stripe-api/) — The Orgs / Teams / Stripe API from Cal.com — 3 operation(s) for orgs / teams / stripe.
+- [Cal.com Orgs / Teams / Users / Schedules API](https://apis.io/apis/cal-com/cal-com-orgs-teams-users-schedules-api/) — The Orgs / Teams / Users / Schedules API from Cal.com — 1 operation(s) for orgs / teams / users / schedules.
+- [Cal.com Orgs / Teams / Workflows API](https://apis.io/apis/cal-com/cal-com-orgs-teams-workflows-api/) — The Orgs / Teams / Workflows API from Cal.com — 5 operation(s) for orgs / teams / workflows.
+- [Cal.com Orgs / Users API](https://apis.io/apis/cal-com/cal-com-orgs-users-api/) — The Orgs / Users API from Cal.com — 2 operation(s) for orgs / users.
+- [Cal.com Orgs / Users / Bookings API](https://apis.io/apis/cal-com/cal-com-orgs-users-bookings-api/) — The Orgs / Users / Bookings API from Cal.com — 1 operation(s) for orgs / users / bookings.
+- [Cal.com Orgs / Users / Conferencing API](https://apis.io/apis/cal-com/cal-com-orgs-users-conferencing-api/) — The Orgs / Users / Conferencing API from Cal.com — 2 operation(s) for orgs / users / conferencing.
+- [Cal.com Orgs / Users / OOO API](https://apis.io/apis/cal-com/cal-com-orgs-users-ooo-api/) — The Orgs / Users / OOO API from Cal.com — 3 operation(s) for orgs / users / ooo.
+- [Cal.com Orgs / Users / Schedules API](https://apis.io/apis/cal-com/cal-com-orgs-users-schedules-api/) — The Orgs / Users / Schedules API from Cal.com — 2 operation(s) for orgs / users / schedules.
+- [Cal.com Orgs / Webhooks API](https://apis.io/apis/cal-com/cal-com-orgs-webhooks-api/) — The Orgs / Webhooks API from Cal.com — 2 operation(s) for orgs / webhooks.
+- [Cal.com Out of Office API](https://apis.io/apis/cal-com/cal-com-out-of-office-api/) — The Out of Office API from Cal.com — 2 operation(s) for out of office.
+- [Cal.com Routing forms API](https://apis.io/apis/cal-com/cal-com-routing-forms-api/) — The Routing forms API from Cal.com — 1 operation(s) for routing forms.
+- [Cal.com Team Event Types API](https://apis.io/apis/cal-com/cal-com-team-event-types-api/) — The Team Event Types API from Cal.com — 6 operation(s) for team event types.
+- [Cal.com Teams API](https://apis.io/apis/cal-com/cal-com-teams-api/) — The Teams API from Cal.com — 2 operation(s) for teams.
+- [Cal.com Teams / Booking limit pools API](https://apis.io/apis/cal-com/cal-com-teams-booking-limit-pools-api/) — The Teams / Booking limit pools API from Cal.com — 4 operation(s) for teams / booking limit pools.
+- [Cal.com Teams / Bookings API](https://apis.io/apis/cal-com/cal-com-teams-bookings-api/) — The Teams / Bookings API from Cal.com — 1 operation(s) for teams / bookings.
+- [Cal.com Teams / Event Types / Webhooks API](https://apis.io/apis/cal-com/cal-com-teams-event-types-webhooks-api/) — The Teams / Event Types / Webhooks API from Cal.com — 2 operation(s) for teams / event types / webhooks.
+- [Cal.com Teams / Events API](https://apis.io/apis/cal-com/cal-com-teams-events-api/) — The Teams / Events API from Cal.com — 1 operation(s) for teams / events.
+- [Cal.com Teams / Invite API](https://apis.io/apis/cal-com/cal-com-teams-invite-api/) — The Teams / Invite API from Cal.com — 1 operation(s) for teams / invite.
+- [Cal.com Teams / Memberships API](https://apis.io/apis/cal-com/cal-com-teams-memberships-api/) — The Teams / Memberships API from Cal.com — 2 operation(s) for teams / memberships.
+- [Cal.com Teams / Routing forms / Responses API](https://apis.io/apis/cal-com/cal-com-teams-routing-forms-responses-api/) — The Teams / Routing forms / Responses API from Cal.com — 1 operation(s) for teams / routing forms / responses.
+- [Cal.com Teams / Schedules API](https://apis.io/apis/cal-com/cal-com-teams-schedules-api/) — The Teams / Schedules API from Cal.com — 1 operation(s) for teams / schedules.
+- [Cal.com Teams / Users / OOO API](https://apis.io/apis/cal-com/cal-com-teams-users-ooo-api/) — The Teams / Users / OOO API from Cal.com — 2 operation(s) for teams / users / ooo.
+- [Cal.com Teams Verified Resources API](https://apis.io/apis/cal-com/cal-com-teams-verified-resources-api/) — The Teams Verified Resources API from Cal.com — 8 operation(s) for teams verified resources.
+- [Cal.com Timezones API](https://apis.io/apis/cal-com/cal-com-timezones-api/) — The Timezones API from Cal.com — 1 operation(s) for timezones.
+- [Cal.com Workflows API](https://apis.io/apis/cal-com/cal-com-workflows-api/) — The Workflows API from Cal.com — 3 operation(s) for workflows.
+- [Cal.com Contacts API](https://apis.io/apis/cal-com/cal-com-contacts-api/) — The Contacts API from Cal.com, for contacts.
+- [Cal.com Discover API](https://apis.io/apis/cal-com/cal-com-discover-api/) — The Discover API from Cal.com, for discover.
+- [Cal.com Event Type Sequences API](https://apis.io/apis/cal-com/cal-com-event-type-sequences-api/) — The Event Type Sequences API from Cal.com, for event type sequences.
+- [Cal.com Feedback API](https://apis.io/apis/cal-com/cal-com-feedback-api/) — The Feedback API from Cal.com, for feedback.
+- [Cal.com Orgs / Teams / Event Type Sequences API](https://apis.io/apis/cal-com/cal-com-orgs-teams-event-type-sequences-api/) — The Orgs / Teams / Event Type Sequences API from Cal.com, for orgs / teams / event type sequences.
+- [Cal.com Allow Lists API](https://apis.io/apis/cal-com/cal-com-allow-lists-api/) — The Allow Lists API from Cal.com, for allow lists.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Cal Com Webhooks](https://apis.io/asyncapis/cal-com/cal-com-webhooks/)
 - [Cal.com Webhooks](https://apis.io/asyncapis/cal-com/cal-com-webhooks-asyncapi/)
 
 #### Event channels (22)
@@ -145,7 +210,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cal Com Agentic Access](https://apis.io/agentic-access/cal-com/cal-com-agentic-access/)
+- [Cal.com Agentic Access](https://apis.io/agentic-access/cal-com/cal-com-agentic-access/)
+
+#### JSON Schema (173)
+
+The data models the API reads and writes.
+
+- [AddAttendeeInput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-add-attendee-input-2024-08-13/)
+- [AddAttendeeOutput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-add-attendee-output-2024-08-13/)
+- [AddGuestsInput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-add-guests-input-2024-08-13/)
+- [AddGuestsOutput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-add-guests-output-2024-08-13/)
+- [AssignOptionUserOutput](https://apis.io/schemas/cal-com/cal-com-assign-option-user-output/)
+- [AssignOrganizationAttributeOptionToUserInput](https://apis.io/schemas/cal-com/cal-com-assign-organization-attribute-option-to-user-input/)
+- [BlockOrgBookingInput](https://apis.io/schemas/cal-com/cal-com-block-org-booking-input/)
+- [BlockOrgBookingOutput](https://apis.io/schemas/cal-com/cal-com-block-org-booking-output/)
+- [BookingFieldsInput_2026_06_12](https://apis.io/schemas/cal-com/cal-com-booking-fields-input-2026-06-12/)
+- [BookingInsightsInput](https://apis.io/schemas/cal-com/cal-com-booking-insights-input/)
+- [BookingLimitsUsageInput](https://apis.io/schemas/cal-com/cal-com-booking-limits-usage-input/)
+- [CancelBookingOutput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-cancel-booking-output-2024-08-13/)
+- [ChargeCreditsInput](https://apis.io/schemas/cal-com/cal-com-charge-credits-input/)
+- [ConferencingAppOutputResponseDto](https://apis.io/schemas/cal-com/cal-com-conferencing-app-output-response-dto/)
+- [ConferencingAppsOutputResponseDto](https://apis.io/schemas/cal-com/cal-com-conferencing-apps-output-response-dto/)
+- [ConnectedCalendarsOutput](https://apis.io/schemas/cal-com/cal-com-connected-calendars-output/)
+- [CreateBookingInput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-create-booking-input-2024-08-13/)
+- [CreateDelegationCredentialOutput](https://apis.io/schemas/cal-com/cal-com-create-delegation-credential-output/)
+- [CreateEventInput](https://apis.io/schemas/cal-com/cal-com-create-event-input/)
+- [CreateEventTypeInput_2026_06_12](https://apis.io/schemas/cal-com/cal-com-create-event-type-input-2026-06-12/)
+- [CreateIcsFeedInputDto](https://apis.io/schemas/cal-com/cal-com-create-ics-feed-input-dto/)
+- [CreateIcsFeedOutputResponseDto](https://apis.io/schemas/cal-com/cal-com-create-ics-feed-output-response-dto/)
+- [CreateInstantBookingInput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-create-instant-booking-input-2024-08-13/)
+- [CreateManagedOrganizationOutput](https://apis.io/schemas/cal-com/cal-com-create-managed-organization-output/)
+- [CreateManagedUserInput](https://apis.io/schemas/cal-com/cal-com-create-managed-user-input/)
+- …and 148 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cal Com Context](https://apis.io/jsonld/cal-com/cal-com-context/)
 
 #### Collections (23)
 
@@ -175,37 +277,70 @@ Postman and Open Collection request collections.
 - [Cal.diy API v2 Api Keys Verified Resources API](https://apis.io/collections/cal-com/open-cal-com-verified-resources-api/)
 - [Cal.diy API v2 Api Keys Webhooks API](https://apis.io/collections/cal-com/open-cal-com-webhooks-api/)
 
-#### Governance rules (1)
+#### Overlays (81)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Cal.com Allow Lists Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-allow-lists-api-phrasing-overlay/)
+- [Cal.com Api Keys Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-api-keys-api-phrasing-overlay/)
+- [Cal.com Bookings Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-bookings-api-phrasing-overlay/)
+- [Cal.com Bookings Attendees Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-bookings-attendees-api-phrasing-overlay/)
+- [Cal.com Bookings Email Verification Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-bookings-email-verification-api-phrasing-overlay/)
+- [Cal.com Bookings Guests Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-bookings-guests-api-phrasing-overlay/)
+- [Cal.com Bookings Routing Trace Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-bookings-routing-trace-api-phrasing-overlay/)
+- [Cal.com Cal Unified Calendars Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-cal-unified-calendars-api-phrasing-overlay/)
+- [Cal.com Calendars Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-calendars-api-phrasing-overlay/)
+- [Cal.com Conferencing Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-conferencing-api-phrasing-overlay/)
+- [Cal.com Credits Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-credits-api-phrasing-overlay/)
+- [Cal.com Deprecated Platform Managed Users Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-deprecated-platform-managed-users-api-phrasing-overlay/)
+- [Cal.com Deprecated Platform Oauth Clients Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-deprecated-platform-oauth-clients-api-phrasing-overlay/)
+- [Cal.com Deprecated Platform Webhooks Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-deprecated-platform-webhooks-api-phrasing-overlay/)
+- [Cal.com Destination Calendars Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-destination-calendars-api-phrasing-overlay/)
+- [Cal.com Event Types Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-event-types-api-phrasing-overlay/)
+- [Cal.com Event Types Private Links Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-event-types-private-links-api-phrasing-overlay/)
+- [Cal.com Event Types Webhooks Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-event-types-webhooks-api-phrasing-overlay/)
+- [Cal.com Events Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-events-api-phrasing-overlay/)
+- [Cal.com Insights Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-insights-api-phrasing-overlay/)
+- [Cal.com Links Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-links-api-phrasing-overlay/)
+- [Cal.com Managed Orgs Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-managed-orgs-api-phrasing-overlay/)
+- [Cal.com Me Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-me-api-phrasing-overlay/)
+- [Cal.com Notifications Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-notifications-api-phrasing-overlay/)
+- [Cal.com Oauth2 Api Phrasing Overlay](https://apis.io/overlays/cal-com/cal-com-oauth2-api-phrasing-overlay/)
+- …and 56 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Cal.com — asyncapi rules](https://apis.io/rules/cal-com/cal-com-asyncapi-spectral-rules/)
+- [Cal.com API Rules](https://apis.io/rules/cal-com/cal-com-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cal Com Domain Security](https://apis.io/security/cal-com/cal-com-domain-security/)
-- [Cal Com Trust Center](https://apis.io/security/cal-com/cal-com-trust-center/)
-- [Cal Com Vulnerability Disclosure](https://apis.io/security/cal-com/cal-com-vulnerability-disclosure/)
+- [Cal.com Authentication](https://apis.io/security/cal-com/cal-com-authentication/)
+- [Cal.com Domain Security](https://apis.io/security/cal-com/cal-com-domain-security/)
+- [Cal.com Trust Center](https://apis.io/security/cal-com/cal-com-trust-center/)
+- [Cal.com Vulnerability Disclosure](https://apis.io/security/cal-com/cal-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cal Com Plans Pricing](https://apis.io/plans/cal-com/cal-com-plans-pricing/)
+- [Cal.com Plans Pricing](https://apis.io/plans/cal-com/cal-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cal Com Rate Limits](https://apis.io/rate-limits/cal-com/cal-com-rate-limits/)
+- [Cal.com Rate Limits](https://apis.io/rate-limits/cal-com/cal-com-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cal Com Finops](https://apis.io/finops/cal-com/cal-com-finops/)
+- [Cal.com Finops](https://apis.io/finops/cal-com/cal-com-finops/)
 
 ## Where to find this API
 
@@ -213,23 +348,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://cal.com/)
 - [Documentation](https://cal.com/docs/api-reference)
+- [Getting started](https://cal.com/docs/agent-quickstart)
+- [API reference](https://cal.com/docs/llms.txt)
 - [Pricing](https://cal.com/pricing)
+- [Support](https://app.cal.com/support)
+- [Changelog](https://cal.com/changelog)
 - [Blog](https://cal.com/blog)
+- [Security](https://cal.com/security)
+- [Compliance](https://trust.cal.com/)
+- [Terms of service](https://cal.com/terms)
+- [Privacy policy](https://cal.com/privacy)
+- [Status](https://status.cal.com)
 
 ## API Evangelist rating
 
-**Kin Score 37.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 39.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 49.6 |
+| Discoverability | 75.0 |
+| Contract quality | 54.3 |
 | Contract governance | 13.6 |
-| Operational transparency | 23.7 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 26.3 |
+| Access clarity | 25.5 |
 
-**Agent readiness 49.2** — agent-ready (gated down from agent-native)
+**Agent readiness 55.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -240,20 +384,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
