@@ -160,7 +160,7 @@ Everything profiled for Cal.com is published on APIs.io rather than in this repo
 - [Cal.com Event Type Sequences API](https://apis.io/apis/cal-com/cal-com-event-type-sequences-api/) — The Event Type Sequences API from Cal.com, for event type sequences.
 - [Cal.com Feedback API](https://apis.io/apis/cal-com/cal-com-feedback-api/) — The Feedback API from Cal.com, for feedback.
 - [Cal.com Orgs / Teams / Event Type Sequences API](https://apis.io/apis/cal-com/cal-com-orgs-teams-event-type-sequences-api/) — The Orgs / Teams / Event Type Sequences API from Cal.com, for orgs / teams / event type sequences.
-- [Cal.com Allow Lists API](https://apis.io/apis/cal-com/cal-com-allow-lists-api/) — The Allow Lists API from Cal.com, for allow lists.
+- [Cal.com Allow Lists API](https://apis.io/apis/cal-com/cal-com-allow-lists-api/) — The Allow Lists API from Cal.com — 2 operation(s) for allow lists.
 
 ### Published properties
 
@@ -212,7 +212,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Cal.com Agentic Access](https://apis.io/agentic-access/cal-com/cal-com-agentic-access/)
 
-#### JSON Schema (173)
+#### JSON Schema (247)
 
 The data models the API reads and writes.
 
@@ -226,22 +226,22 @@ The data models the API reads and writes.
 - [BlockOrgBookingOutput](https://apis.io/schemas/cal-com/cal-com-block-org-booking-output/)
 - [BookingFieldsInput_2026_06_12](https://apis.io/schemas/cal-com/cal-com-booking-fields-input-2026-06-12/)
 - [BookingInsightsInput](https://apis.io/schemas/cal-com/cal-com-booking-insights-input/)
+- [BookingLimitPoolHostResponseOutput](https://apis.io/schemas/cal-com/cal-com-booking-limit-pool-host-response-output/)
+- [BookingLimitPoolHostsOutput](https://apis.io/schemas/cal-com/cal-com-booking-limit-pool-hosts-output/)
 - [BookingLimitsUsageInput](https://apis.io/schemas/cal-com/cal-com-booking-limits-usage-input/)
+- [BookingReferencesOutput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-booking-references-output-2024-08-13/)
+- [CalendarInvitesInput](https://apis.io/schemas/cal-com/cal-com-calendar-invites-input/)
 - [CancelBookingOutput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-cancel-booking-output-2024-08-13/)
 - [ChargeCreditsInput](https://apis.io/schemas/cal-com/cal-com-charge-credits-input/)
 - [ConferencingAppOutputResponseDto](https://apis.io/schemas/cal-com/cal-com-conferencing-app-output-response-dto/)
 - [ConferencingAppsOutputResponseDto](https://apis.io/schemas/cal-com/cal-com-conferencing-apps-output-response-dto/)
+- [ConferencingAppsWithDefaultOutputResponseDto](https://apis.io/schemas/cal-com/cal-com-conferencing-apps-with-default-output-response-dto/)
 - [ConnectedCalendarsOutput](https://apis.io/schemas/cal-com/cal-com-connected-calendars-output/)
 - [CreateBookingInput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-create-booking-input-2024-08-13/)
+- [CreateBookingLimitPoolInput](https://apis.io/schemas/cal-com/cal-com-create-booking-limit-pool-input/)
 - [CreateDelegationCredentialOutput](https://apis.io/schemas/cal-com/cal-com-create-delegation-credential-output/)
 - [CreateEventInput](https://apis.io/schemas/cal-com/cal-com-create-event-input/)
-- [CreateEventTypeInput_2026_06_12](https://apis.io/schemas/cal-com/cal-com-create-event-type-input-2026-06-12/)
-- [CreateIcsFeedInputDto](https://apis.io/schemas/cal-com/cal-com-create-ics-feed-input-dto/)
-- [CreateIcsFeedOutputResponseDto](https://apis.io/schemas/cal-com/cal-com-create-ics-feed-output-response-dto/)
-- [CreateInstantBookingInput_2024_08_13](https://apis.io/schemas/cal-com/cal-com-create-instant-booking-input-2024-08-13/)
-- [CreateManagedOrganizationOutput](https://apis.io/schemas/cal-com/cal-com-create-managed-organization-output/)
-- [CreateManagedUserInput](https://apis.io/schemas/cal-com/cal-com-create-managed-user-input/)
-- …and 148 more published on APIs.io
+- …and 222 more published on APIs.io
 
 #### JSON-LD (1)
 
